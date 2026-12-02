@@ -28,7 +28,7 @@ Claude scaffolds the folder structure, generates starter files, and blocks you f
 | `style_guide.md` | Python coding standards, style rules, review checklist (v4.3) |
 | `literate.md` | Generates literate-program Markdown walkthroughs of source files |
 | `commands/` | Slash commands — see [Slash commands](#slash-commands) |
-| `agents/` | Subagents by model tier: `explorer` (haiku), `reviewer` (sonnet), `architect` (opus) |
+| `agents/` | Subagents by model tier: `explorer` (haiku), `reviewer` (sonnet), `architect` (fable); opus runs `reviewer` with the model overridden |
 | `hooks/` | `block-secrets.sh` blocks writes to credential files; `post-edit-ruff.sh` runs ruff on each edited `.py`; `session-start-context.sh` surfaces `current.md` at session start |
 | `settings.json` | Permissions, deny list, and hook wiring |
 | `templates/` | Starter files: LICENSE, README, .gitignore, Makefile, ruff.toml, pre-commit hook, feature/task/issue templates |
